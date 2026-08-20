@@ -1,7 +1,8 @@
 .banner {
-background-color: darkgrey;
-text-align: center;
+  background-color: darkgrey;
+  text-align: center;
 }
+
 .banner img {
-max-width: 100%;
+  max-width: 100%;
 }
